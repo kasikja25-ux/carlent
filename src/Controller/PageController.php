@@ -31,4 +31,11 @@ class PageController extends AbstractController
     {
         return $this->render("home.html.twig", []);
     }
+
+
+    #[Route('/car', name: 'car')]
+    public function car():Response
+    {
+        return $this->render("car.html.twig", []);
+    }
 }
